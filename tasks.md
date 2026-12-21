@@ -1,6 +1,6 @@
 # Discovery Tasks
 
-> Last updated: 2026-W51 · source: discovery pipeline
+> Last updated: 2026-W52 · source: discovery pipeline
 
 ## Ranked backlog
 
@@ -13,7 +13,7 @@
 - **pipeline**: issues
 - **url**: https://github.com/hashicorp/terraform/issues/2253
 - **summary**: repo=hashicorp/terraform comments=169 thumbs=1541
-- **seen**: 2026-W51
+- **seen**: 2026-W52
 
 ### 2. [issues] Please support something like "allow-failure" for a given job
 <!-- fingerprint:issues:actions/runner#2347 -->
@@ -24,7 +24,7 @@
 - **pipeline**: issues
 - **url**: https://github.com/actions/runner/issues/2347
 - **summary**: repo=actions/runner comments=195 thumbs=1468
-- **seen**: 2026-W51
+- **seen**: 2026-W52
 
 ### 3. [issues] A method to override configuration and meta arguments within a module
 <!-- fingerprint:issues:hashicorp/terraform#27360 -->
@@ -35,7 +35,7 @@
 - **pipeline**: issues
 - **url**: https://github.com/hashicorp/terraform/issues/27360
 - **summary**: repo=hashicorp/terraform comments=86 thumbs=1409
-- **seen**: 2026-W51
+- **seen**: 2026-W52
 
 ### 4. [issues] Instantiating Multiple Providers with a loop
 <!-- fingerprint:issues:hashicorp/terraform#19932 -->
@@ -46,7 +46,7 @@
 - **pipeline**: issues
 - **url**: https://github.com/hashicorp/terraform/issues/19932
 - **summary**: repo=hashicorp/terraform comments=128 thumbs=1122
-- **seen**: 2026-W51
+- **seen**: 2026-W52
 
 ### 5. [issues] Command to early-exit the job and set check conclusion
 <!-- fingerprint:issues:actions/runner#662 -->
@@ -57,7 +57,7 @@
 - **pipeline**: issues
 - **url**: https://github.com/actions/runner/issues/662
 - **summary**: repo=actions/runner comments=69 thumbs=930
-- **seen**: 2026-W51
+- **seen**: 2026-W52
 
 ### 6. [issues] Using variables in terraform backend config block
 <!-- fingerprint:issues:hashicorp/terraform#13022 -->
@@ -68,18 +68,18 @@
 - **pipeline**: issues
 - **url**: https://github.com/hashicorp/terraform/issues/13022
 - **summary**: repo=hashicorp/terraform comments=315 thumbs=1202
-- **seen**: 2026-W51
+- **seen**: 2026-W52
 
 ### 7. [issues] Support "multi-choice" input type for manual workflows
 <!-- fingerprint:issues:actions/runner#2076 -->
 - **priority**: 0.35
-- **score**: 2572.0
+- **score**: 2578.0
 - **axes**: reward=2 difficulty=2 risk=2 source=heuristic
 - **rationale**: heuristic axes
 - **pipeline**: issues
 - **url**: https://github.com/actions/runner/issues/2076
-- **summary**: repo=actions/runner comments=378 thumbs=1097
-- **seen**: 2026-W51
+- **summary**: repo=actions/runner comments=378 thumbs=1100
+- **seen**: 2026-W52
 
 ### 8. [issues] Ability to pass providers to modules in for_each
 <!-- fingerprint:issues:hashicorp/terraform#24476 -->
@@ -90,18 +90,18 @@
 - **pipeline**: issues
 - **url**: https://github.com/hashicorp/terraform/issues/24476
 - **summary**: repo=hashicorp/terraform comments=190 thumbs=782
-- **seen**: 2026-W51
+- **seen**: 2026-W52
 
 ### 9. [issues] allow `-target` to accept globs
 <!-- fingerprint:issues:hashicorp/terraform#2182 -->
 - **priority**: 0.16
-- **score**: 1372.0
+- **score**: 1373.0
 - **axes**: reward=2 difficulty=2 risk=1 source=heuristic
 - **rationale**: heuristic axes
 - **pipeline**: issues
 - **url**: https://github.com/hashicorp/terraform/issues/2182
-- **summary**: repo=hashicorp/terraform comments=60 thumbs=656
-- **seen**: 2026-W51
+- **summary**: repo=hashicorp/terraform comments=61 thumbs=656
+- **seen**: 2026-W52
 
 ### 10. [issues] Support for dynamic blocks and meta-arguments
 <!-- fingerprint:issues:hashicorp/terraform#24188 -->
@@ -112,7 +112,7 @@
 - **pipeline**: issues
 - **url**: https://github.com/hashicorp/terraform/issues/24188
 - **summary**: repo=hashicorp/terraform comments=65 thumbs=586
-- **seen**: 2026-W51
+- **seen**: 2026-W52
 
 ### 11. [issues] Runner pain · stale
 <!-- fingerprint:issues:a/b#1 -->
